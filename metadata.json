@@ -1,0 +1,7 @@
+{
+  "name": "SoulSync",
+  "description": "A smart, interactive relationship companion for couples to grow together, track simulated distance, and plan dates using Gemini 2.5 Flash and Google Maps Grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
